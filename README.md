@@ -1,3 +1,5 @@
+<p align="right"><a href="https://mprantikk.github.io/"><img src=".github/mp-mark.svg" alt="MP logo, Masud Parvej" height="36"></a></p>
+
 # 🏓 BD RCM Table Tennis Tournament 2026
 
 A live tournament hub I built for our office table tennis tournament: draw, schedule, group tables, knockout bracket and live match scoring in one page, synced in real time for everyone watching.
